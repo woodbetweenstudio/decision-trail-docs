@@ -1,6 +1,6 @@
 # Security and data
 
-*Decision Trail by Wood Between Studio. Last updated December 8, 2026.*
+*Decision Trail by Wood Between Studio. Last updated December 16, 2026.*
 
 ## Where your data lives
 Decision Trail is built entirely on Atlassian Forge. Decisions are stored in **Forge hosted storage** on Atlassian's infrastructure, in the data-residency region Atlassian applies to your Jira site. We run **no servers, no database and no third-party services**, and the app makes **no outbound network calls** (its manifest declares no external egress). We cannot browse your stored decisions.
@@ -30,7 +30,7 @@ We follow Atlassian's Forge user-privacy requirements: a weekly job reports acco
 Forge logs may contain counts and error messages and, on a failed Jira comment, an issue key. They never contain decision text. Logs are handled by Atlassian's platform.
 
 ## Vulnerabilities
-Report a suspected vulnerability to woodbetweenstudio@mail.grokbot.com with "SECURITY" in the subject. We acknowledge within 3 business days and fix confirmed issues according to Atlassian's Marketplace security bug-fix timelines.
+Report a suspected vulnerability to woodbetweenstudio@mail.grokbot.com with "SECURITY" in the subject. We acknowledge within 3 business days and fix confirmed issues according to Atlassian's Marketplace security bug-fix timelines. See our [Security policy and bug fix policy](security-policy) and [Security incident response plan](incident-response).
 
 ## Open source
 The source of the original Decision Trail build is public at https://github.com/woodbetweenstudio/decision-trail (Apache-2.0).

@@ -2,7 +2,7 @@
 
 *By Wood Between Studio.* Keep the reasons behind your work next to the work.
 
-[Documentation](#documentation) · [Privacy policy](privacy) · [End-user terms](terms) · [Security and data](security) · [Support](support)
+[Documentation](#documentation) · [Privacy policy](privacy) · [End-user terms](terms) · [Security and data](security) · [Security policy](security-policy) · [Support](support)
 
 Teams lose the "why". Someone asks "why did we pick this vendor?" and nobody remembers, so the decision gets argued again or quietly undone. Decision Trail makes recording a decision a thirty-second job on the Jira issue itself, and makes the answer one question away for anyone, human or AI agent.
 
